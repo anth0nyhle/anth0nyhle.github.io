@@ -18,25 +18,26 @@ links:
     url: "https://anthonyhle.com/publications.html"
   - label: Projects
     url: "https://anthonyhle.com/projects.html"
+  - label: Blog
+    url: "https://anthonyhle.com/blog.html"
 output:
   postcards::trestles
 ---
-
 ## Hello world! 👋
 
 I am a biomechanical engineer focused on using biomechanics, robotics, and data science to drive innovation in medical devices and health technologies.
 
-I earned my PhD in Biomedical Engineering at the University of Utah in 2025, where I conducted research in the [FAMM Lab](https://lenzfammlab.mech.utah.edu/) within the Department of Mechanical Engineering. My work focused on foot and ankle orthopaedic biomechanics, developing a robotic cadaveric simulator with an integrated tendon force actuator system to study the kinematic mechanisms of the talocrural, subtalar, and midtarsal joints. This research combines biomechanics, robotics, and machine learning to provide a unique interdisciplinary approach to understanding foot and ankle function.
+I earned my PhD in Biomedical Engineering at the [University of Utah](https://www.bme.utah.edu/) in 2025, where I conducted research in the [FAMM Laboratory](https://lenzfammlab.mech.utah.edu/) and [Orthopaedic Research Laboratory](https://medicine.utah.edu/orthopaedics/research/labs/harold-dunn). My work focused on foot and ankle orthopaedic biomechanics, developing a robotic cadaveric simulator with an integrated tendon force actuator system to study the kinematic mechanisms of the talocrural, subtalar, and midtarsal joints. This research combines biomechanics, robotics, and machine learning to provide a unique interdisciplinary approach to understanding foot and ankle function.
 
-I also completed Graduate Certificate in Deep Learning in AI & Robotics from the Kahlert School of Computing at the University of Utah, where I strengthened my expertise in robotics and machine learning through advanced coursework in machine learning, deep learning, data visualization, and medical robotics.
+I also completed [Graduate Certificate in Deep Learning in AI & Robotics](https://www.cs.utah.edu/graduate/academic-programs/certificate-programs/graduate-certificate-in-deep-learning/) from the [Kahlert School of Computing](https://www.cs.utah.edu/) at the University of Utah, where I strengthened my expertise in robotics, computer vision, and machine learning through advanced coursework in machine learning, deep learning, data visualization, and medical robotics.
 
 ******
 
 ## Career Objective 🚀
 
-My career goal is to leverage robotics and data science to address real-world problems and create positive impact, particularly for disadvantaged and underrepresented communities.
+My career goal is to leverage engineering and data science to address real-world clinical problems, develop human-centered tools, and improve access to healthcare and technology, particularly for disadvantaged and underrepresented communities.
 
-I am seeking opportunities as a research engineer, product development engineer, clinical development engineer, or systems engineer in medical robotics, medical devices, or health technology.
+<!-- I am seeking opportunities as a research engineer, product development engineer, clinical development engineer, or systems engineer in medical robotics, medical devices, or health technology. -->
 
 <!-- ****** -->
 
@@ -62,9 +63,9 @@ I am seeking opportunities as a research engineer, product development engineer,
 
 ## Background
 
-I grew up in Spartanburg, SC and earned my BS in Chemistry with a minor in Applied Mathematics from Wofford College in 2015. After graduation, I interned as a research chemist at the E. & J. Gallo Winery Research Laboratory in Modesto, CA. My growing interests in medicine and engineering led me to Corvallis, OR, where I completed my MS in Bioengineering with a minor in Robotics at Oregon State University. Under the guidance of [Ravi Balasubramanian](https://engineering.oregonstate.edu/people/ravi-balasubramanian) and Jim Sweeney, I developed data-driven biomechanical models for simulating the kinematics and dynamics of novel implantable passive mechanisms for upper extremity tendon transfer surgery.
+I grew up in Spartanburg, SC and earned my BS in Chemistry with a minor in Applied Mathematics from [Wofford College](https://www.wofford.edu/) in 2015. After graduation, I interned as a research chemist at the [Gallo Winery Research Laboratory](https://www.gallo.com/) in Modesto, CA. My growing interests in medicine and engineering led me to Corvallis, OR, where I completed my MS in [Bioengineering](https://engineering.oregonstate.edu/CBEE) with a minor in [Robotics](https://engineering.oregonstate.edu/CoRIS) at Oregon State University. Under the guidance of [Ravi Balasubramanian](https://engineering.oregonstate.edu/people/ravi-balasubramanian) and Jim Sweeney, I developed data-driven biomechanical models for simulating the kinematics and dynamics of novel implantable passive mechanisms for upper extremity tendon transfer surgery.
 
-After completing my MS, I received an Oak Ridge Institute for Science and Education (ORISE) Research Fellowship to conduct research in the Orthopaedic Biomechanics Laboratory at the Walter Reed National Military Medical Center in Bethesda, MD. As a research fellow, I collaborated with surgeons to design biomechanical cadaveric studies across multiple orthopaedic specialties, including sports medicine, spine, and trauma.
+After completing my MS, I received an [Oak Ridge Institute for Science and Education](https://orise.orau.gov/index.html) (ORISE) Research Fellowship to conduct research in the Orthopaedic Biomechanics Laboratory at the [Walter Reed National Military Medical Center](https://walterreed.tricare.mil/) in Bethesda, MD. As a research fellow, I collaborated with surgeons to design biomechanical cadaveric studies across multiple orthopaedic specialties, including sports medicine, spine, and trauma.
 
 When I am not designing hardware or troubleshooting code, I am out mountain biking, rock climbing, skiing, or hiking with my dog and friends.
 
@@ -84,15 +85,17 @@ When I am not designing hardware or troubleshooting code, I am out mountain biki
 
 ## Experiences 👨🏻‍🔬
 
-**Graduate Research Assistant** | Utah Orthopaedic Research Laboratory | Jan 2022--Present
+**Clinical Engineer** | Illuminant Surgical | Jan 2026--Present
 
-**Research Analyst** | Utah Orthopaedic Research Laboratory | Oct--Dec 2021
+**Graduate Research Assistant** | Foot & Ankle Mechanics & Morphology Laboratory | Jan 2022--Dec 2025
+
+**Research Analyst** | Orthopaedic Research Laboratory | Oct--Dec 2021
 
 **Musculoskeletal Biomechanics Research Fellow** | Walter Reed National Military Medical Center | Mar 2020--Sept 2021
 
 **Graduate Research Assistant** | Robotic & Human Control Systems Laboratory | Sept 2016--Feb 2020
 
-**Chemistry Research Intern** | E. & J. Gallo Winery Research Laboratory | Jun--Nov 2015
+**Chemistry Research Intern** | Gallo Winery Research Laboratory | Jun--Nov 2015
 
 ******
 
@@ -118,38 +121,30 @@ When I am not designing hardware or troubleshooting code, I am out mountain biki
 
 **American Society of Biomechanics - Utah Student Chapter** | Vice President/Treasurer | Aug 2022--May 2025
 
-<!-- **American Society of Biomechanics - Utah Student Chapter** | Member | Jan 2022--Present -->
-
 **Utah BME Graduate Student Advisory Committee** | EDI Co-Chair, Co-Treasurer | Aug 2021--May 2025
-
-<!-- **Utah BME Graduate Student Advisory Committee** | Member | Jan 2022--Present -->
 
 **Utah Graduate Women in Biomedical Engineering** | Member | Jan 2022--May 2025
 
 **OSU CBEE Graduate Student Association** | Bioengineering Chairman | 2017--2018
 
-<!-- **OSU CBEE Graduate Student Association** | Member | 2016--2020 -->
-
 **OSU Robotics Graduate Student Association** | Co-Founder & Co-President | 2016--2018
-
-<!-- **OSU Robotics Graduate Student Association** | Member | 2016--2020 -->
 
 ******
 
 ## Community 🌱
 
-**TEDx Salt Lake City** | Organizing Committee | 2023--Present
+**TEDx Salt Lake City** | Organizing Committee | 2023--2025
 
-**Wasatch Adaptive Sports** | Snowbird, UT | 2021--Present
+**Wasatch Adaptive Sports** | Snowbird, UT | 2021--2025
 
 **WeDo Lego Robotics** | OSU STEM Academy | 2016--2019
 
 **Makers Club** | Corvallis-Benton County Public Library | 2016
 
-******
+<!-- ****** -->
 
-## News & Press 📰
+<!-- ## News & Press 📰 -->
 
-[**OSU College of Engineering**](https://cbee.oregonstate.edu/node/809) | Sept 2019
+<!-- [**OSU College of Engineering**](https://cbee.oregonstate.edu/node/809) | Sept 2019 -->
 
-[**Momentum Magazine**](http://www.journalgraphicsdigitalpublications.com/epubs/OSUALUMNIASSOCIATIONINC/MomentumSpring2019/viewer/desktop/) | Jun 2019
+<!-- [**Momentum Magazine**](http://www.journalgraphicsdigitalpublications.com/epubs/OSUALUMNIASSOCIATIONINC/MomentumSpring2019/viewer/desktop/) | Jun 2019 -->
