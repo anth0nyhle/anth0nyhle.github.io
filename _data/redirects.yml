@@ -1,0 +1,20 @@
+# Old file URL -> new URL. Used by 404.html so links shared before the redesign keep working.
+"/documents/cv/Le_CV_20251112.pdf": /assets/cv/Le_CV.pdf
+"/documents/cv/Le_CV_20251202.pdf": /assets/cv/Le_CV.pdf
+"/documents/cv/Le_CV_20251204.pdf": /assets/cv/Le_CV.pdf
+"/documents/pubs/Browning-2019-An Investigation of a Novel Tend.pdf": /assets/papers/2017-browning-tendon-transfer.pdf
+"/documents/pubs/Le-2021-A Biomechanical Comparison of High-Ten.pdf": /assets/papers/2021-le-tape-suture.pdf
+"/documents/pubs/Chang-2021-Biomechanical Comparison of Anatomi.pdf": /assets/papers/2022-chang-ucl-reconstruction.pdf
+"/documents/pubs/Colantonio-2021-Intramedullary Unicortical But.pdf": /assets/papers/2022-colantonio-distal-biceps.pdf
+"/documents/pubs/Colantonio-2022-All-Suture Suspensory Button H.pdf": /assets/papers/2022-colantonio-suspensory-button.pdf
+"/documents/pubs/Lundy-2022-Biomechanical Changes in the Ankle.pdf": /assets/papers/2022-lundy-syndesmosis.pdf
+"/documents/pubs/Colantonio-2023-Hooks Versus Pedicle Screws at.pdf": /assets/papers/2023-colantonio-hooks-pedicle-screws.pdf
+"/documents/pubs/Colantonio-2023-Subcortical Backup Tibial Fixa.pdf": /assets/papers/2023-colantonio-tibial-fixation.pdf
+"/documents/pubs/Murphy-2023-Biomechanical Analysis of Multilev.pdf": /assets/papers/2023-murphy-posterior-cervical.pdf
+"/documents/pubs/Murphy-2024-Biomechanical Comparison of Anteri.pdf": /assets/papers/2024-murphy-anterior-cervical.pdf
+"/documents/pubs/Carver-2025-Individual and Combined Effects of.pdf": /assets/papers/2025-carver-acl-meniscus.pdf
+"/documents/pubs/SSIAI2.pdf": /assets/papers/2025-jones-guardrail-detection.pdf
+"/documents/pubs/Le-2025-Cardan sequence selection influences s.pdf": /assets/papers/2025-le-cardan-sequences.pdf
+"/documents/pubs/Le_CMBBE2025_Abstract_v2.pdf": /assets/papers/2025-le-muscle-forces-abstract.pdf
+"/documents/pubs/Le-2025-Passive ankle and hindfoot kinematics.pdf": /assets/papers/2025-le-passive-kinematics.pdf
+"/documents/pubs/Thompson-2025-Early Failure Detection in Auton.pdf": /assets/papers/2025-thompson-failure-detection.pdf

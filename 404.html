@@ -1,0 +1,12 @@
+---
+title: Page not found
+permalink: /404.html
+---
+<h1>Page not found</h1>
+<p>There is no page at this address. Try the <a href="/">home page</a>, <a href="/publications.html">publications</a>, or <a href="/projects.html">projects</a>.</p>
+<script>
+  // Forward links to files that moved (see _data/redirects.yml).
+  const moved = {{ site.data.redirects | jsonify }};
+  const target = moved[decodeURIComponent(location.pathname)];
+  if (target) location.replace(target);
+</script>

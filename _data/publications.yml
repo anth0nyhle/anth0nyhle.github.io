@@ -1,0 +1,144 @@
+# Publications, newest first. The page groups them by year automatically.
+# PDFs live in assets/papers/, thumbnails in assets/img/publications/.
+# Entries with a `status` are listed under "In preparation and under review";
+# once published, delete `status` and set `date` and `year`.
+# `selected: true` also shows the paper on the home page.
+
+- title: "Sequence- and Attention-Based Models for Predicting Lower Limb Muscle Forces from Ground Reaction Forces During the Stance Phase of Gait"
+  authors: "AH Le, B Keller, T Lunde, SD Uhlrich, A Silder, BC Heiderscheit, DG Thelen, AL Lenz"
+  venue: "Computational Methods in Biomechanics and Biomedical Engineering"
+  status: "In preparation"
+  image: le-muscle-forces.webp
+
+- title: "Characterizing the Relationship Between Isolated Extrinsic Muscle Activity and Talocrural, Subtalar, and Midtarsal Joint Kinematics"
+  authors: "AH Le, O Skoda, HB Henninger, AL Lenz"
+  venue: "Journal of Biomechanics"
+  status: "Submitted December 2025"
+  image: le-muscle-activity.webp
+
+- title: "Fine-Tuning Pre-Trained Faster R-CNN to Reduce False Positives in Guardrail Damage Detection from Dashcam Images"
+  authors: "ST Jones, AH Le, R Raj, D Sacharny, Z Al-Halah, TC Henderson, S Kundur"
+  venue: "IEEE Southwest Symposium on Image Analysis and Interpretation"
+  status: "Submitted November 2025"
+  pdf: 2025-jones-guardrail-detection.pdf
+  image: 2025-jones-guardrail-detection.webp
+
+- title: "Cardan Sequence Selection Influences Subtalar and Talonavicular Joint Kinematics"
+  authors: "AH Le, K Knutson, AC Peterson, BA MacWilliams, KM Kruger, AL Lenz"
+  venue: "Journal of Biomechanics"
+  date: "November 2025"
+  year: 2025
+  pdf: 2025-le-cardan-sequences.pdf
+  doi: 10.1016/j.jbiomech.2025.112948
+  image: 2025-le-cardan-sequences.webp
+  selected: true
+
+- title: "Passive Ankle and Hindfoot Kinematics Within a Robot-Driven Tibial Movement Envelope"
+  authors: "AH Le, AC Peterson, JA Larrea Rodriguez, T Miyamoto, F Nickisch, AL Lenz"
+  venue: "Journal of Biomechanics"
+  date: "June 2025"
+  year: 2025
+  pdf: 2025-le-passive-kinematics.pdf
+  doi: 10.1016/j.jbiomech.2025.112740
+  image: 2025-le-passive-kinematics.webp
+  selected: true
+
+- title: "Individual and Combined Effects of Anterior Cruciate Ligament and Lateral Meniscus Injuries and Surgical Interventions on Tibiofemoral Peak Pressure Magnitude Vary by Flexion Angle"
+  authors: "JL Carver, AH Le, DF Colantonio, RM Putko, DL Rodkey, MB Bird, WB Roach, CJ Tucker, JF Dickens, BD Hendershot, MD Helgeson, TC Mauntel"
+  venue: "Arthroscopy, Sports Medicine, and Rehabilitation"
+  date: "April 2025"
+  year: 2025
+  pdf: 2025-carver-acl-meniscus.pdf
+  doi: 10.1016/j.asmr.2025.101152
+  image: 2025-carver-acl-meniscus.webp
+
+- title: "Early Failure Detection in Autonomous Surgical Soft-Tissue Manipulation via Uncertainty Quantification"
+  authors: "J Thompson, R Koe, AH Le, G Goodman, DS Brown, A Kuntz"
+  venue: "arXiv preprint"
+  date: "January 2025"
+  year: 2025
+  pdf: 2025-thompson-failure-detection.pdf
+  arxiv: "2501.10561"
+  image: 2025-thompson-failure-detection.webp
+
+- title: "Biomechanical Comparison of Anterior Cervical Plate Fixation Versus Integrated Fixation Cage for Anterior Cervical Discectomy and Fusion"
+  authors: "TP Murphy, JD Tran, DF Colantonio, AH Le, DR Fredericks, WB Roach, J Chung, AJ Pisano, SC Wagner, MD Helgeson"
+  venue: "Clinical Spine Surgery"
+  date: "April 2024"
+  year: 2024
+  pdf: 2024-murphy-anterior-cervical.pdf
+  image: 2024-murphy-anterior-cervical.webp
+
+- title: "Biomechanical Analysis of Multilevel Posterior Cervical Spinal Fusion Constructs"
+  authors: "TP Murphy, DF Colantonio, AH Le, DR Fredericks, CD Schlaff, E Holm, AS Sebastian, AJ Pisano, MD Helgeson, SC Wagner"
+  venue: "Clinical Spine Surgery"
+  date: "June 2023"
+  year: 2023
+  pdf: 2023-murphy-posterior-cervical.pdf
+  image: 2023-murphy-posterior-cervical.webp
+
+- title: "Hooks Versus Pedicle Screws at the Upper Instrumented Level: An In Vitro Biomechanical Comparison"
+  authors: "DF Colantonio, AH Le, AJ Pisano, JM Chung, SC Wagner, DR Fredericks, WB Roach, CD Schlaff, A Dill, MD Helgeson"
+  venue: "Spine"
+  date: "April 2023"
+  year: 2023
+  pdf: 2023-colantonio-hooks-pedicle-screws.pdf
+  image: 2023-colantonio-hooks-pedicle-screws.webp
+
+- title: "Subcortical Backup Tibial Fixation in Anterior Cruciate Ligament Reconstruction has Similar Maximal Strength to Current Techniques"
+  authors: "DF Colantonio, RK Kicklighter, AH Le, MA Nowicki, MA Posner, LF Zhou, SM Gee"
+  venue: "Arthroscopy, Sports Medicine, and Rehabilitation"
+  date: "February 2023"
+  year: 2023
+  pdf: 2023-colantonio-tibial-fixation.pdf
+  image: 2023-colantonio-tibial-fixation.webp
+
+- title: "All-Suture Suspensory Button Has Similar Biomechanical Performance to Metal Suspensory Button for Onlay Subpectoral Biceps Tenodesis"
+  authors: "DF Colantonio, CJ Tucker, TP Murphy, PK Mescher, AH Le, RM Putko, ER Holm, R Weishar, TK Vippa, TN Rubic, ES Chang"
+  venue: "Arthroscopy, Sports Medicine, and Rehabilitation"
+  date: "December 2022"
+  year: 2022
+  pdf: 2022-colantonio-suspensory-button.pdf
+  image: 2022-colantonio-suspensory-button.webp
+
+- title: "Biomechanical Changes in the Ankle Joint after Syndesmosis and Deltoid Injury and Subsequent Repair in a Cadaveric Model"
+  authors: "A Lundy, DF Colantonio, AH Le, RC Lee, AS Piscoya, E Holm, TT Eckel"
+  venue: "Foot & Ankle Orthopaedics"
+  date: "November 2022"
+  year: 2022
+  pdf: 2022-lundy-syndesmosis.pdf
+  image: 2022-lundy-syndesmosis.webp
+
+- title: "Biomechanical Comparison of Anatomic Restoration of the Ulnar Footprint vs Traditional Ulnar Tunnels in Ulnar Collateral Ligament Reconstruction"
+  authors: "ES Chang, AH Le, AM Looney, DF Colantonio, WB Roach, MD Helgeson, DM Clark, DR Fredericks, S Nagda"
+  venue: "American Journal of Sports Medicine"
+  date: "April 2022"
+  year: 2022
+  pdf: 2022-chang-ucl-reconstruction.pdf
+  image: 2022-chang-ucl-reconstruction.webp
+
+- title: "Intramedullary Unicortical Button and All-Suture Anchors Provide Similar Maximum Strength for Onlay Distal Biceps Tendon Repair"
+  authors: "DF Colantonio, AH Le, LE Keeling, SE Slaven, T Vippa, MD Helgeson, ES Chang"
+  venue: "Arthroscopy"
+  date: "February 2022"
+  year: 2022
+  pdf: 2022-colantonio-distal-biceps.pdf
+  image: 2022-colantonio-distal-biceps.webp
+
+- title: "A Biomechanical Comparison of High-Tensile Strength Tape Versus High-Tensile Strength Suture for Tendon Fixation Under Cyclic Loading"
+  authors: "AH Le, WB Roach, TC Mauntel, BD Hendershot, MD Helgeson, DF Colantonio, DR Fredericks, SE Slaven, AJ Pisano, LE LeClere"
+  venue: "Arthroscopy"
+  date: "September 2021"
+  year: 2021
+  pdf: 2021-le-tape-suture.pdf
+  image: 2021-le-tape-suture.webp
+  selected: true
+  award: "Arthroscopy Journal Award for Basic Science Research Excellence, Runner-Up"
+
+- title: "An Investigation of a Novel Tendon Transfer Surgery for High Median-Ulnar Nerve Palsy in a Chicken Model"
+  authors: "GR Browning, AH Le, JJ Warnock, R Balasubramanian"
+  venue: "Journal of Investigative Surgery"
+  date: "October 2017"
+  year: 2017
+  pdf: 2017-browning-tendon-transfer.pdf
+  image: 2017-browning-tendon-transfer.webp

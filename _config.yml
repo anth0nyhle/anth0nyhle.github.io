@@ -1,0 +1,28 @@
+# GitHub Pages builds this site with Jekyll on every push to main.
+title: Tony Le
+tagline: Biomechanical engineer
+author: Anthony H. Le
+description: >-
+  Tony Le is a biomechanical engineer working across biomechanics, robotics, and
+  data science for medical devices and health technologies.
+url: https://anthonyhle.com
+lang: en
+
+cv: /assets/cv/Le_CV.pdf
+
+nav:
+  - { label: About, url: / }
+  - { label: Publications, url: /publications.html }
+  - { label: Projects, url: /projects.html }
+  - { label: CV, url: /cv.html }
+
+social:
+  - { label: GitHub, url: "https://github.com/anth0nyhle" }
+  - { label: LinkedIn, url: "https://www.linkedin.com/in/anth0nyhle/" }
+  - { label: Twitter, url: "https://twitter.com/Anth0nyHLe" }
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude: [README.md]
