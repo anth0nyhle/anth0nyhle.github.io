@@ -10,19 +10,13 @@
   status: "In preparation"
   image: le-muscle-forces.webp
 
-- title: "Fine-Tuning Pre-Trained Faster R-CNN to Reduce False Positives in Guardrail Damage Detection from Dashcam Images"
-  authors: "ST Jones, AH Le, R Raj, D Sacharny, Z Al-Halah, TC Henderson, S Kundur"
-  venue: "IEEE Southwest Symposium on Image Analysis and Interpretation"
-  status: "Submitted November 2025"
-  pdf: 2025-jones-guardrail-detection.pdf
-  image: 2025-jones-guardrail-detection.webp
-
 - title: "Metatarsal Strains During Loading and Motion of the Foot and Ankle in a Cadaveric Model"
   authors: "JM Nicolescu, AH Le, AC Peterson, R Rodriguez, AL Lenz, KL Troy"
   venue: "Journal of Orthopaedic Research"
   date: "September 2026"
   year: 2026
   doi: 10.1002/jor.70281
+  image: 2026-nicolescu-metatarsal-strains.webp
 
 - title: "Characterizing the Relationship Between Isolated Extrinsic Lower Limb Muscle Activity and Talocrural, Subtalar, and Midtarsal Joint Kinematics Under an Unweighted Condition"
   authors: "AH Le, O Sroka, HB Henninger, AL Lenz"
@@ -33,6 +27,15 @@
   doi: 10.1016/j.jbiomech.2026.113408
   image: 2026-le-muscle-activity.webp
   selected: true
+
+- title: "Fine-Tuning Pre-Trained Faster R-CNN to Reduce False Positives in Guardrail Damage Detection from Dashcam Images"
+  authors: "ST Jones, AH Le, R Raj, D Sacharny, Z Al-Halah, TC Henderson, S Kundur"
+  venue: "IEEE Southwest Symposium on Image Analysis and Interpretation"
+  date: "March 2026"
+  year: 2026
+  pdf: 2025-jones-guardrail-detection.pdf
+  doi: 10.1109/ssiai68148.2026.11553790
+  image: 2025-jones-guardrail-detection.webp
 
 - title: "Cardan Sequence Selection Influences Subtalar and Talonavicular Joint Kinematics"
   authors: "AH Le, K Knutson, AC Peterson, BA MacWilliams, KM Kruger, AL Lenz"
