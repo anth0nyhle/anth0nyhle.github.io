@@ -4,9 +4,7 @@
 <img class="portrait" src="/assets/img/profile.webp" alt="Portrait of Tony Le" width="180" height="180">
 <div markdown="1">
 
-# Tony Le
-
-I am a biomechanical engineer focused on using biomechanics, robotics, and data science to drive innovation in medical devices and health technologies.
+I am a biomechanical engineer focused on advancing research and innovation in surgical navigation and medical robotics to elevate the standard of care and improve patient outcomes.
 
 {% for item in site.social %}[{{ item.label }}]({{ item.url }}){% endfor %}[CV (PDF)]({{ site.cv }})
 {: .links}
@@ -18,7 +16,7 @@ I earned my PhD in Biomedical Engineering at the [University of Utah](https://ww
 
 I also completed a [Graduate Certificate in Deep Learning in AI & Robotics](https://www.cs.utah.edu/graduate/academic-programs/certificate-programs/graduate-certificate-in-deep-learning/) from the [Kahlert School of Computing](https://www.cs.utah.edu/) at the University of Utah, where I strengthened my expertise in robotics, computer vision, and machine learning through advanced coursework in machine learning, deep learning, data visualization, and medical robotics.
 
-My career goal is to leverage engineering and data science to address real-world clinical problems, develop human-centered tools, and improve access to healthcare and technology, particularly for disadvantaged and underrepresented communities.
+My career goal is to leverage systems engineering to address real-world clinical problems, develop human-centered tools, and improve access to healthcare and technology, particularly for disadvantaged and underrepresented communities.
 
 ## Selected publications
 

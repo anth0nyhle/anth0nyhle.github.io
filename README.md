@@ -18,8 +18,6 @@ Files are named `year-firstauthor-topic`. Keep images around 500 to 700 px wide,
 
     magick figure.png -resize "720x>" -quality 84 figure.webp
 
-`_src/cv.tex` is the LaTeX CV source; it is not published on the site.
-
 ## Previewing locally (optional)
 
 With Ruby installed: `gem install jekyll`, then `jekyll serve` and open http://localhost:4000.
