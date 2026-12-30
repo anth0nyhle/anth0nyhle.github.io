@@ -2,7 +2,7 @@
   --text: #1c1f23;
   --muted: #5a626b;
   --rule: #dcdfe3;
-  --link: #1b4f8f;
+  --link: #756b8a;
   --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
 }
 
@@ -49,8 +49,8 @@ img, video { display: block; max-width: 100%; }
 .site-header { padding: 1.5rem 0 0.75rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--rule); }
 .site-name { color: var(--text); font-weight: 700; text-decoration: none; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
-.site-header nav a { color: var(--muted); text-decoration: none; }
-.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--text); text-decoration: underline; }
+.site-header nav a { text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current] { text-decoration: underline; }
 .site-footer {
   margin-top: 3.5rem;
   padding: 1rem 0 2rem;
@@ -58,7 +58,7 @@ img, video { display: block; max-width: 100%; }
   color: var(--muted);
   font-size: 0.95rem;
 }
-.site-footer a { margin-left: 1rem; color: inherit; }
+.site-footer a { margin-left: 1rem; }
 .site-footer a:first-child { margin-left: 0; }
 
 /* Home */
