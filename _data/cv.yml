@@ -12,7 +12,7 @@ sections:
       - title: "MS in Bioengineering, Minor in Robotics"
         detail: "Oregon State University"
         date: "Dec 2020"
-      - title: "BS in Chemistry, Minor in Mathematics"
+      - title: "BS in Chemistry, Minor in Applied Mathematics"
         detail: "Wofford College"
         date: "May 2015"
 
@@ -31,7 +31,7 @@ sections:
         detail: "Walter Reed National Military Medical Center"
         date: "Mar 2020–Sept 2021"
       - title: "Graduate Research Assistant"
-        detail: "Robotic & Human Control Systems Laboratory"
+        detail: "Robotics & Human Control Systems Laboratory"
         date: "Sept 2016–Feb 2020"
       - title: "Chemistry Research Intern"
         detail: "Gallo Winery Research Laboratory"

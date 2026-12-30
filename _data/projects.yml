@@ -109,9 +109,6 @@
     the neural network achieved 81 percent accuracy on the evaluation set, outperforming the
     classical models and ranking 11th out of 142 students. The project highlights end-to-end
     model development, from algorithmic implementation to tuning and evaluation.
-  links:
-    - label: Code
-      url: https://github.com/anth0nyhle/UtahCoursework/tree/main/CS6350-MachineLearning/project
 
 - title: "Towards an Autonomous Surgical Retraction System via Uncertainty Quantification"
   image: surgical-uncertainty.webp
