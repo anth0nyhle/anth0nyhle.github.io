@@ -1,6 +1,6 @@
 {%- assign pub = include.pub -%}
 <li class="entry">
-  <img src="/assets/img/publications/{{ pub.image }}" alt="" loading="lazy">
+  {% if pub.image %}<img src="/assets/img/publications/{{ pub.image }}" alt="" loading="lazy">{% else %}<span></span>{% endif %}
   <div>
     <h3>{{ pub.title }}</h3>
     <p class="authors">{{ pub.authors | replace: "AH Le", "<strong>AH Le</strong>" }}</p>
