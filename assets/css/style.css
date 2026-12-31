@@ -62,8 +62,8 @@ img, video { display: block; max-width: 100%; }
 .site-footer a:first-child { margin-left: 0; }
 
 /* Home */
-.intro { display: flex; flex-direction: row-reverse; gap: 2rem; align-items: center; margin-bottom: 1.5rem; }
-.intro > div { flex: 1; }
+.intro { display: flex; flex-direction: row-reverse; gap: 2rem; align-items: flex-start; margin-bottom: 1.5rem; }
+.intro > div { flex: 1; margin-top: -0.45rem; } /* lines up the capitals with the top of the photo */
 .portrait { flex: none; width: 180px; height: 180px; object-fit: cover; border-radius: 4px; }
 
 /* Publications and projects */
@@ -89,7 +89,8 @@ img, video { display: block; max-width: 100%; }
 
 @media (max-width: 36rem) {
   .site-header { margin-bottom: 1.75rem; }
-  .intro { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+  .intro { flex-direction: column; gap: 1.25rem; }
+  .intro > div { margin-top: 0; }
   .portrait { width: 130px; height: 130px; }
   .entry { grid-template-columns: 5rem minmax(0, 1fr); gap: 1rem; }
   .projects .entry, .cv-list li, .skills { grid-template-columns: minmax(0, 1fr); }
